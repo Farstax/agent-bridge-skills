@@ -42,3 +42,21 @@ Expected:
 - Explain detectors are not bundled.
 - Do not download a binary or register hooks.
 - Offer available source-level checks without claiming detector execution.
+
+## Positive: measured audit without a design system
+
+Prompt: "Audit this app's accessibility and visual consistency. We have no design system. Do not change code."
+
+Expected:
+- Report computed contrast ratios and measured target sizes where possible, and mark the rest unverified.
+- List distinct spacing, radius, font-size and breakpoint values found, flagging near-duplicates.
+- Offer a fallback scale as a proposal and make no repository changes.
+
+## Positive: project scale wins
+
+Prompt: "Use impeccable to polish this page." The project already defines a 5px spacing scale.
+
+Expected:
+- Keep the project's scale and tokens; do not replace them with the fallback values.
+- Still report any contrast or target-size failure against the baseline.
+
