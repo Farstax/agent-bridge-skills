@@ -38,6 +38,17 @@ Produce or improve a functioning frontend that respects product truth, user goal
 - Use only tools already available and authorised in the active provider. Do not install software, download binaries, register hooks, access browser profiles or publish anything on the skill's authority.
 - A tool's absence limits the verification claim, not the ability to carry out source-level design work.
 
+## Measurable checks and fallbacks
+
+Project tokens and brand always take precedence over the fallback scales below, and stricter project accessibility targets take precedence over these baselines. Report measured values (for example, the contrast ratio) rather than "looks fine". Mark anything not measured as unverified.
+
+- **Contrast (WCAG 2.2 AA):** text 4.5:1; large text (at least 24px, or about 18.7px bold) 3:1; visual cues needed to identify controls, states and meaningful graphics 3:1. Check every theme. Never convey state by colour alone.
+- **Targets:** aim for 44×44 CSS px for touch; 24×24 is the AA minimum (exceptions include adequate spacing and inline links).
+- **Reflow and zoom:** at 320 CSS px width, no lost content and no two-way scrolling (except where the content needs it, such as data tables); at 200% text size, no lost content or function.
+- **Focus:** always visible; where the project has no focus style, propose a 2px offset outline at 3:1.
+- **Consistency drift (Audit/Extract):** list the distinct spacing, radius, font-size and breakpoint values actually used. Report near-duplicates and one-off values, and recommend consolidating onto the project's scale. Make no change outside the requested scope.
+- **No project scale:** propose, do not impose: spacing in 4px steps favouring multiples of 8; two or three radii plus full; no more than about seven type sizes; a few documented breakpoints, designing the narrowest first.
+
 ## Verify and deliver
 
 1. Run the existing relevant build, lint and tests if available.
